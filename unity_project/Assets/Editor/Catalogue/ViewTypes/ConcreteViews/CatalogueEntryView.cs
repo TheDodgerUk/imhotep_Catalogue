@@ -9,6 +9,11 @@ using UnityEngine;
 
 namespace EditorTools.CatalogueViewer
 {
+    public class FilterData
+    {
+        public List<string> Filters = new List<string>();
+    }
+
     public class CatalogueEntryView
     {
         private EnumListView<MetaAttribute> m_MetaAttributeView;

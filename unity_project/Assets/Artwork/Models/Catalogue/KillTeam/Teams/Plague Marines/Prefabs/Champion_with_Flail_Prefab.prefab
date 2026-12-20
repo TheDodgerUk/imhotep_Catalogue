@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6925398592689561834}
   - component: {fileID: 4318426128765644492}
+  - component: {fileID: -5774987401355094158}
+  - component: {fileID: -2772103129129937498}
   m_Layer: 8
   m_Name: Champion_with_Flail_Prefab
   m_TagString: RootCatalogueItem
@@ -46,7 +48,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f656ba065a4dfbe4aa5a4639870d8361, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  size: {x: 0.068463445, y: 0.057591558, z: 0.04190703}
+  size: {x: 0.0684593, y: 0.057593465, z: 0.04190513}
   sizeCm: {x: 6.8, y: 5.8, z: 4.2}
   resizeBy: 1
   targetSize: 0.035
@@ -57,6 +59,49 @@ MonoBehaviour:
   measuredDiameterMM: 39.472847
   lastScaleFactor: 1.4111406
   sampledVertices: 32748
+--- !u!114 &-5774987401355094158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674934535588944865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a231c81fe68e954394c4f50068562fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rootModel: {fileID: 344902072703495280}
+  longestAxisCells: 96
+  surfacePaddingCells: 0
+  maxColliders: 2000
+  maxVoxelCount: 1500000
+  colliderContainer: {fileID: 0}
+--- !u!114 &-2772103129129937498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674934535588944865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03cfce4ffcb31d84bac9603ce0263368, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  includeChildren: 1
+  includeInactive: 1
+  gameObjectCount: 0
+  meshCount: 0
+  uniqueMeshCount: 0
+  triangleCount: 0
+  vertexCount: 0
+  subMeshCount: 0
+  meshRendererCount: 0
+  skinnedMeshRendererCount: 0
+  materialCount: 0
+  textureCount: 0
+  estimatedMeshMemoryMB: 0
 --- !u!1 &988292608529025329
 GameObject:
   m_ObjectHideFlags: 0
@@ -242,7 +287,7 @@ Transform:
   m_GameObject: {fileID: 5155141562381147959}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0.028635122, z: 0}
+  m_LocalPosition: {x: 0, y: 0.02863472, z: 0}
   m_LocalScale: {x: 3.5968573, y: 3.5968573, z: 3.5968573}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -274,7 +319,7 @@ Transform:
   m_GameObject: {fileID: 7996955695354979098}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0.028635122, z: 0}
+  m_LocalPosition: {x: 0, y: 0.02863472, z: 0}
   m_LocalScale: {x: 3.5968573, y: 3.5968573, z: 3.5968573}
   m_ConstrainProportionsScale: 0
   m_Children:

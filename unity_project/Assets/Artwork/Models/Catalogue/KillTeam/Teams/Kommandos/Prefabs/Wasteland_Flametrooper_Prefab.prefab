@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 641316781222677710}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0.029608358, z: 0}
+  m_LocalPosition: {x: 0, y: 0.029613853, z: 0}
   m_LocalScale: {x: 3.111007, y: 3.111007, z: 3.111007}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -217,7 +217,7 @@ Transform:
   m_GameObject: {fileID: 4030554175943055886}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0.029608358, z: 0}
+  m_LocalPosition: {x: 0, y: 0.029613853, z: 0}
   m_LocalScale: {x: 3.111007, y: 3.111007, z: 3.111007}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -234,6 +234,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2677208900651761492}
   - component: {fileID: -3047008849959661403}
+  - component: {fileID: 3527450699058239310}
+  - component: {fileID: 4521833426967332457}
   m_Layer: 8
   m_Name: Wasteland_Flametrooper_Prefab
   m_TagString: RootCatalogueItem
@@ -270,7 +272,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f656ba065a4dfbe4aa5a4639870d8361, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  size: {x: 0.045281544, y: 0.059192806, z: 0.050219603}
+  size: {x: 0.04528133, y: 0.05920206, z: 0.050219435}
   sizeCm: {x: 4.5, y: 5.9, z: 5}
   resizeBy: 1
   targetSize: 0.035
@@ -281,3 +283,46 @@ MonoBehaviour:
   measuredDiameterMM: 39.999992
   lastScaleFactor: 0.9999998
   sampledVertices: 18265
+--- !u!114 &3527450699058239310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5337214777875471736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a231c81fe68e954394c4f50068562fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rootModel: {fileID: 927275167315370011}
+  longestAxisCells: 96
+  surfacePaddingCells: 0
+  maxColliders: 2000
+  maxVoxelCount: 1500000
+  colliderContainer: {fileID: 0}
+--- !u!114 &4521833426967332457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5337214777875471736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03cfce4ffcb31d84bac9603ce0263368, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  includeChildren: 1
+  includeInactive: 1
+  gameObjectCount: 0
+  meshCount: 0
+  uniqueMeshCount: 0
+  triangleCount: 0
+  vertexCount: 0
+  subMeshCount: 0
+  meshRendererCount: 0
+  skinnedMeshRendererCount: 0
+  materialCount: 0
+  textureCount: 0
+  estimatedMeshMemoryMB: 0
