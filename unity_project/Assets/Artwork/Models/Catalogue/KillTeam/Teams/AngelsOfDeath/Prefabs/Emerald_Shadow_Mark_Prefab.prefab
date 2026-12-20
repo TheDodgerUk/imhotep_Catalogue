@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 909377513281385262}
   - component: {fileID: 3735044961198797489}
+  - component: {fileID: 4574068231128489103}
+  - component: {fileID: 6133969881069320952}
   m_Layer: 8
   m_Name: Emerald_Shadow_Mark_Prefab
   m_TagString: RootCatalogueItem
@@ -46,7 +48,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f656ba065a4dfbe4aa5a4639870d8361, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  size: {x: 0.057543036, y: 0.041163117, z: 0.039720133}
+  size: {x: 0.05756674, y: 0.04116178, z: 0.039727237}
   sizeCm: {x: 5.8, y: 4.1, z: 4}
   resizeBy: 1
   targetSize: 0.035
@@ -57,6 +59,49 @@ MonoBehaviour:
   measuredDiameterMM: 40
   lastScaleFactor: 1
   sampledVertices: 161015
+--- !u!114 &4574068231128489103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3317765197539066830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a231c81fe68e954394c4f50068562fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rootModel: {fileID: 4394634672241874272}
+  longestAxisCells: 96
+  surfacePaddingCells: 0
+  maxColliders: 2000
+  maxVoxelCount: 1500000
+  colliderContainer: {fileID: 0}
+--- !u!114 &6133969881069320952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3317765197539066830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03cfce4ffcb31d84bac9603ce0263368, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  includeChildren: 1
+  includeInactive: 1
+  gameObjectCount: 0
+  meshCount: 0
+  uniqueMeshCount: 0
+  triangleCount: 0
+  vertexCount: 0
+  subMeshCount: 0
+  meshRendererCount: 0
+  skinnedMeshRendererCount: 0
+  materialCount: 0
+  textureCount: 0
+  estimatedMeshMemoryMB: 0
 --- !u!1 &3392849038146354131
 GameObject:
   m_ObjectHideFlags: 0
@@ -82,7 +127,7 @@ Transform:
   m_GameObject: {fileID: 3392849038146354131}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0.020602826, z: 0}
+  m_LocalPosition: {x: 0, y: 0.020600213, z: 0}
   m_LocalScale: {x: 3.0234156, y: 3.0234156, z: 3.0234156}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -221,7 +266,7 @@ Transform:
   m_GameObject: {fileID: 7459442601986367238}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0.020602826, z: 0}
+  m_LocalPosition: {x: 0, y: 0.020600213, z: 0}
   m_LocalScale: {x: 3.0234156, y: 3.0234156, z: 3.0234156}
   m_ConstrainProportionsScale: 0
   m_Children:
