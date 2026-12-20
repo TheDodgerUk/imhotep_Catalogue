@@ -51,10 +51,10 @@ namespace EditorTools.CatalogueViewer
 
             m_Tabs = new List<IEditorView>
             {
-                m_CatalogueEntryTab, presetTab,
-                new ProfileDataTab(),
-                new BrandTab(Catalogue.Instance),
-                new CategoriesTab(Catalogue.Instance),
+                m_CatalogueEntryTab, //presetTab,
+               // new ProfileDataTab(),
+               // new BrandTab(Catalogue.Instance),
+              //  new CategoriesTab(Catalogue.Instance),
             };
 
             EditorHelper.UnfocusControls();
